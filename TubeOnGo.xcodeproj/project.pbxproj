@@ -1,0 +1,690 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A2A271FD2D5078D9001E776A /* TubeOnGo Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = A2A271FC2D5078D9001E776A /* TubeOnGo Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A2A272022D5078D9001E776A /* TubeOnGoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A272012D5078D9001E776A /* TubeOnGoApp.swift */; };
+		A2A272042D5078D9001E776A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A272032D5078D9001E776A /* ContentView.swift */; };
+		A2A272062D5078DB001E776A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2A272052D5078DB001E776A /* Assets.xcassets */; };
+		A2A272092D5078DB001E776A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2A272082D5078DB001E776A /* Preview Assets.xcassets */; };
+		A2A272132D5078DB001E776A /* TubeOnGo_Watch_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A272122D5078DB001E776A /* TubeOnGo_Watch_AppTests.swift */; };
+		A2A2721D2D5078DB001E776A /* TubeOnGo_Watch_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A2721C2D5078DB001E776A /* TubeOnGo_Watch_AppUITests.swift */; };
+		A2A2721F2D5078DB001E776A /* TubeOnGo_Watch_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A2721E2D5078DB001E776A /* TubeOnGo_Watch_AppUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A2A271FE2D5078D9001E776A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2A271F02D5078D9001E776A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A2A271FB2D5078D9001E776A;
+			remoteInfo = "TubeOnGo Watch App";
+		};
+		A2A2720F2D5078DB001E776A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2A271F02D5078D9001E776A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A2A271FB2D5078D9001E776A;
+			remoteInfo = "TubeOnGo Watch App";
+		};
+		A2A272192D5078DB001E776A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2A271F02D5078D9001E776A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A2A271FB2D5078D9001E776A;
+			remoteInfo = "TubeOnGo Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A2A272252D5078DB001E776A /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				A2A271FD2D5078D9001E776A /* TubeOnGo Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A2A271F62D5078D9001E776A /* TubeOnGo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TubeOnGo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2A271FC2D5078D9001E776A /* TubeOnGo Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TubeOnGo Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2A272012D5078D9001E776A /* TubeOnGoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TubeOnGoApp.swift; sourceTree = "<group>"; };
+		A2A272032D5078D9001E776A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A2A272052D5078DB001E776A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2A272082D5078DB001E776A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A2A2720E2D5078DB001E776A /* TubeOnGo Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "TubeOnGo Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2A272122D5078DB001E776A /* TubeOnGo_Watch_AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TubeOnGo_Watch_AppTests.swift; sourceTree = "<group>"; };
+		A2A272182D5078DB001E776A /* TubeOnGo Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "TubeOnGo Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2A2721C2D5078DB001E776A /* TubeOnGo_Watch_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TubeOnGo_Watch_AppUITests.swift; sourceTree = "<group>"; };
+		A2A2721E2D5078DB001E776A /* TubeOnGo_Watch_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TubeOnGo_Watch_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A2A271F92D5078D9001E776A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2A2720B2D5078DB001E776A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2A272152D5078DB001E776A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A2A271EF2D5078D9001E776A = {
+			isa = PBXGroup;
+			children = (
+				A2A272002D5078D9001E776A /* TubeOnGo Watch App */,
+				A2A272112D5078DB001E776A /* TubeOnGo Watch AppTests */,
+				A2A2721B2D5078DB001E776A /* TubeOnGo Watch AppUITests */,
+				A2A271F72D5078D9001E776A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A2A271F72D5078D9001E776A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2A271F62D5078D9001E776A /* TubeOnGo.app */,
+				A2A271FC2D5078D9001E776A /* TubeOnGo Watch App.app */,
+				A2A2720E2D5078DB001E776A /* TubeOnGo Watch AppTests.xctest */,
+				A2A272182D5078DB001E776A /* TubeOnGo Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A2A272002D5078D9001E776A /* TubeOnGo Watch App */ = {
+			isa = PBXGroup;
+			children = (
+				A2A272012D5078D9001E776A /* TubeOnGoApp.swift */,
+				A2A272032D5078D9001E776A /* ContentView.swift */,
+				A2A272052D5078DB001E776A /* Assets.xcassets */,
+				A2A272072D5078DB001E776A /* Preview Content */,
+			);
+			path = "TubeOnGo Watch App";
+			sourceTree = "<group>";
+		};
+		A2A272072D5078DB001E776A /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A2A272082D5078DB001E776A /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		A2A272112D5078DB001E776A /* TubeOnGo Watch AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				A2A272122D5078DB001E776A /* TubeOnGo_Watch_AppTests.swift */,
+			);
+			path = "TubeOnGo Watch AppTests";
+			sourceTree = "<group>";
+		};
+		A2A2721B2D5078DB001E776A /* TubeOnGo Watch AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A2A2721C2D5078DB001E776A /* TubeOnGo_Watch_AppUITests.swift */,
+				A2A2721E2D5078DB001E776A /* TubeOnGo_Watch_AppUITestsLaunchTests.swift */,
+			);
+			path = "TubeOnGo Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A2A271F52D5078D9001E776A /* TubeOnGo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2A272262D5078DB001E776A /* Build configuration list for PBXNativeTarget "TubeOnGo" */;
+			buildPhases = (
+				A2A271F42D5078D9001E776A /* Resources */,
+				A2A272252D5078DB001E776A /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2A271FF2D5078D9001E776A /* PBXTargetDependency */,
+			);
+			name = TubeOnGo;
+			productName = TubeOnGo;
+			productReference = A2A271F62D5078D9001E776A /* TubeOnGo.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		A2A271FB2D5078D9001E776A /* TubeOnGo Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2A272222D5078DB001E776A /* Build configuration list for PBXNativeTarget "TubeOnGo Watch App" */;
+			buildPhases = (
+				A2A271F82D5078D9001E776A /* Sources */,
+				A2A271F92D5078D9001E776A /* Frameworks */,
+				A2A271FA2D5078D9001E776A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TubeOnGo Watch App";
+			productName = "TubeOnGo Watch App";
+			productReference = A2A271FC2D5078D9001E776A /* TubeOnGo Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A2A2720D2D5078DB001E776A /* TubeOnGo Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2A272292D5078DB001E776A /* Build configuration list for PBXNativeTarget "TubeOnGo Watch AppTests" */;
+			buildPhases = (
+				A2A2720A2D5078DB001E776A /* Sources */,
+				A2A2720B2D5078DB001E776A /* Frameworks */,
+				A2A2720C2D5078DB001E776A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2A272102D5078DB001E776A /* PBXTargetDependency */,
+			);
+			name = "TubeOnGo Watch AppTests";
+			productName = "TubeOnGo Watch AppTests";
+			productReference = A2A2720E2D5078DB001E776A /* TubeOnGo Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A2A272172D5078DB001E776A /* TubeOnGo Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2A2722C2D5078DB001E776A /* Build configuration list for PBXNativeTarget "TubeOnGo Watch AppUITests" */;
+			buildPhases = (
+				A2A272142D5078DB001E776A /* Sources */,
+				A2A272152D5078DB001E776A /* Frameworks */,
+				A2A272162D5078DB001E776A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2A2721A2D5078DB001E776A /* PBXTargetDependency */,
+			);
+			name = "TubeOnGo Watch AppUITests";
+			productName = "TubeOnGo Watch AppUITests";
+			productReference = A2A272182D5078DB001E776A /* TubeOnGo Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A2A271F02D5078D9001E776A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					A2A271F52D5078D9001E776A = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					A2A271FB2D5078D9001E776A = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					A2A2720D2D5078DB001E776A = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = A2A271FB2D5078D9001E776A;
+					};
+					A2A272172D5078DB001E776A = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = A2A271FB2D5078D9001E776A;
+					};
+				};
+			};
+			buildConfigurationList = A2A271F32D5078D9001E776A /* Build configuration list for PBXProject "TubeOnGo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A2A271EF2D5078D9001E776A;
+			productRefGroup = A2A271F72D5078D9001E776A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A2A271F52D5078D9001E776A /* TubeOnGo */,
+				A2A271FB2D5078D9001E776A /* TubeOnGo Watch App */,
+				A2A2720D2D5078DB001E776A /* TubeOnGo Watch AppTests */,
+				A2A272172D5078DB001E776A /* TubeOnGo Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A2A271F42D5078D9001E776A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2A271FA2D5078D9001E776A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2A272092D5078DB001E776A /* Preview Assets.xcassets in Resources */,
+				A2A272062D5078DB001E776A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2A2720C2D5078DB001E776A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2A272162D5078DB001E776A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A2A271F82D5078D9001E776A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2A272042D5078D9001E776A /* ContentView.swift in Sources */,
+				A2A272022D5078D9001E776A /* TubeOnGoApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2A2720A2D5078DB001E776A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2A272132D5078DB001E776A /* TubeOnGo_Watch_AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2A272142D5078DB001E776A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2A2721D2D5078DB001E776A /* TubeOnGo_Watch_AppUITests.swift in Sources */,
+				A2A2721F2D5078DB001E776A /* TubeOnGo_Watch_AppUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A2A271FF2D5078D9001E776A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A2A271FB2D5078D9001E776A /* TubeOnGo Watch App */;
+			targetProxy = A2A271FE2D5078D9001E776A /* PBXContainerItemProxy */;
+		};
+		A2A272102D5078DB001E776A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A2A271FB2D5078D9001E776A /* TubeOnGo Watch App */;
+			targetProxy = A2A2720F2D5078DB001E776A /* PBXContainerItemProxy */;
+		};
+		A2A2721A2D5078DB001E776A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A2A271FB2D5078D9001E776A /* TubeOnGo Watch App */;
+			targetProxy = A2A272192D5078DB001E776A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A2A272202D5078DB001E776A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A2A272212D5078DB001E776A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A2A272232D5078DB001E776A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TubeOnGo Watch App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TubeOnGo;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Gio.TubeOnGo.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Debug;
+		};
+		A2A272242D5078DB001E776A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TubeOnGo Watch App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TubeOnGo;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Gio.TubeOnGo.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Release;
+		};
+		A2A272272D5078DB001E776A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_KEY_CFBundleDisplayName = TubeOnGo;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Gio.TubeOnGo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A2A272282D5078DB001E776A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_KEY_CFBundleDisplayName = TubeOnGo;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Gio.TubeOnGo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A2A2722A2D5078DB001E776A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gio.TubeOnGo-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TubeOnGo Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TubeOnGo Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Debug;
+		};
+		A2A2722B2D5078DB001E776A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gio.TubeOnGo-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TubeOnGo Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TubeOnGo Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Release;
+		};
+		A2A2722D2D5078DB001E776A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gio.TubeOnGo-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "TubeOnGo Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Debug;
+		};
+		A2A2722E2D5078DB001E776A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gio.TubeOnGo-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "TubeOnGo Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A2A271F32D5078D9001E776A /* Build configuration list for PBXProject "TubeOnGo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2A272202D5078DB001E776A /* Debug */,
+				A2A272212D5078DB001E776A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2A272222D5078DB001E776A /* Build configuration list for PBXNativeTarget "TubeOnGo Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2A272232D5078DB001E776A /* Debug */,
+				A2A272242D5078DB001E776A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2A272262D5078DB001E776A /* Build configuration list for PBXNativeTarget "TubeOnGo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2A272272D5078DB001E776A /* Debug */,
+				A2A272282D5078DB001E776A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2A272292D5078DB001E776A /* Build configuration list for PBXNativeTarget "TubeOnGo Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2A2722A2D5078DB001E776A /* Debug */,
+				A2A2722B2D5078DB001E776A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2A2722C2D5078DB001E776A /* Build configuration list for PBXNativeTarget "TubeOnGo Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2A2722D2D5078DB001E776A /* Debug */,
+				A2A2722E2D5078DB001E776A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A2A271F02D5078D9001E776A /* Project object */;
+}
